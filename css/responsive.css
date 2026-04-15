@@ -1,0 +1,469 @@
+
+   /*1050px*/
+@media (max-width: 1050px) {
+
+    .container .nada h1 {
+        font-size: 50px;
+    }
+ header .hug {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+    }
+     header .add1 {
+        width: 80%;
+    }
+
+    .add1 .add4 {
+        width: 50%;
+        height: auto;
+    }
+
+    .add1 input,
+    .add1 .add3 textarea {
+        width: 100%;
+    }
+    header .include{
+        width: 70%;
+    }
+    footer .our-media{
+        width: 60%;
+    }
+    .htable {
+        width: 90%;
+    }
+
+    th, td {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .this h2 {
+        font-size: 45px;
+    }
+}
+
+
+  /* 850px*/
+
+
+@media (max-width: 850px) {
+
+    nav {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    header ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    header ul li a {
+        font-size: 14px;
+        margin-right: 10px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 55px;
+    }
+
+    .container .nada h1 {
+        font-size: 38px;
+    }
+    header .hug {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .hug .a h2 {
+        font-size: 35px;
+    }
+
+    .hug .a a {
+        font-size: 28px;
+    }
+    header .add1 {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .add1 .add4 {
+        width: 100%;
+        height: 300px;
+    }
+
+    .add1 .add3 {
+        width: 100%;
+    }
+
+    .add1 input,
+    .add1 .add3 textarea {
+        width: 100%;
+    }
+    header .include{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .include .contact img{
+        max-height: 300px;
+        object-fit: contain;
+    }
+    footer .our-media{
+        width: 70%;
+        gap: 10px;
+    }
+    .htable {
+        width: 95%;
+    }
+
+    th, td {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .this h2 {
+        font-size: 38px;
+    }
+}
+
+  /* 650px*/
+
+@media (max-width: 650px) {
+    .xx{
+        display: none;
+    }
+    nav{
+        justify-content: center;
+        border: none;
+        display: flex;
+        flex-direction: column;
+    }
+    nav a{
+        font-size: 22px;
+        padding: 15px;
+    }
+    .logo{
+        display: none;
+    }
+    .head {
+        width: 220px;
+        height: 220px;
+    }
+
+    .container .nada h1 {
+        font-size: 32px;
+    }
+
+    .container .nada h5 {
+        font-size: 16px;
+    }
+
+    .nada button {
+        font-size: 16px;
+    }
+header .hug {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .hug .a img {
+        height: 180px;
+    }
+    header .addcours {
+        font-size: 40px;
+    }
+
+    header .add1 {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .add1 .add4 {
+        height: 250px;
+    }
+    .call h2{
+        font-size: 80px;
+    }
+
+    header .include{
+        width: 90%;
+        padding: 20px;
+    }
+
+    .include .log input,
+    .include .log textarea{
+        max-width: 100%;
+    }
+     footer .our-media{
+        width: 85%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    footer .our-media div{
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: rgba(255,255,255,0.1);
+    }
+    .htable {
+        width: 100%;
+        padding: 0 15px;
+        margin: 30px auto;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .this h2 {
+        font-size: 30px;
+    }
+}
+
+  /* 450px*/
+
+@media (max-width: 450px) {
+
+    .container .nada h1 {
+        font-size: 26px;
+    }
+
+    .container .nada h5 {
+        font-size: 14px;
+    }
+
+    .nada button {
+        width: 100%;
+    }
+
+   
+    header ul li a {
+        font-size: 14px;
+    }
+     nav  {
+        padding: 10px 10px;
+        border-bottom: 1px solid #eee;
+        justify-content: space-around;
+    }
+    nav i{
+        font-size: 17px;
+        transition-duration: 1s;
+    }
+    nav i:hover{
+        color: #e3b081;
+        transform: scale(1.2);
+    }
+    .hug .a {
+        padding: 15px;
+    }
+
+    .hug .a h2 {
+        font-size: 28px;
+    }
+
+    .hug .a a {
+        font-size: 22px;
+    }
+    header .addcours {
+        font-size: 35px;
+    }
+
+    .add1 input,
+    .add1 .add3 textarea {
+        height: auto;
+        padding: 8px;
+    }
+
+    .add1 .add3 button {
+        width: 100%;
+    }
+    .call h2{
+        font-size: 70px;
+    }
+
+    .include .log button{
+        width: 100%;
+    }
+    footer .our-media{
+        width: 90%;
+    }
+
+    footer .our-media div{
+        font-size: 14px;
+    }
+    th, td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .this h2 {
+        font-size: 24px;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+}
+
+   /*350px*/
+
+@media (max-width: 350px) {
+    
+    .container .nada h1 {
+        font-size: 22px;
+    }
+
+    .container .nada h5 {
+        font-size: 13px;
+    }
+
+    .head {
+        width: 180px;
+        height: 180px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 60px;
+    }
+     .hug .a h2 {
+        font-size: 24px;
+    }
+
+    .hug .a p {
+        font-size: 14px;
+    }
+
+    .hug .a a {
+        font-size: 20px;
+    }
+     header .addcours {
+        font-size: 30px;
+    }
+
+    .add1 {
+        padding: 15px;
+    }
+
+    .add1 .add4 {
+        height: 200px;
+    }
+    .call h2{
+        font-size: 60px;
+    }
+
+    header .include{
+        padding: 15px;
+    }
+    footer .our-media div{
+        font-size: 13px;
+        padding: 8px;
+    }
+     th, td {
+        padding: 6px;
+        font-size: 11px;
+    }
+
+    .this h2 {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+}
+
+
+
+   /*300px*/
+@media (max-width: 300px) {
+
+    .container .nada h1 {
+        font-size: 18px;
+    }
+
+    .container .nada h5 {
+        font-size: 12px;
+    }
+
+    header ul li a {
+        font-size: 12px;
+    }
+
+    .nada button {
+        font-size: 14px;
+        padding: 6px;
+    }
+    .hug {
+        padding: 10px;
+    }
+
+    .hug .a {
+        padding: 10px;
+    }
+
+    .hug .a img {
+        height: 150px;
+    }
+
+    .hug .a p {
+        font-size: 12px;
+    }
+     header .addcours {
+        font-size: 25px;
+    }
+
+    .add1 {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .add1 .add4 {
+        height: 180px;
+    }
+
+    .add1 input,
+    .add1 .add3 textarea {
+        font-size: 12px;
+    }
+    .call h2{
+        font-size: 50px;
+    }
+
+    .include .log input,
+    .include .log textarea{
+        font-size: 12px;
+    }
+    footer .our-media{
+        width: 95%;
+    }
+
+    footer .our-media div{
+        font-size: 12px;
+    }
+    th, td {
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    .this h2 {
+        font-size: 18px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+}

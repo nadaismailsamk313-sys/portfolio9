@@ -1,0 +1,475 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family:"Shadows Into Light", cursive ;
+    src: url(../webfonts/Shadows_Into_Light/ShadowsIntoLight-Regular.ttf);
+}
+html, body {
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'shadows', sans-serif;
+}
+body header{
+ width: 100%;
+ background-color: #F6EFE4;
+ padding-top: 20px;
+ border-bottom: #3E2C23 solid 1px;
+}
+header ul{
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    margin-top: 20px;
+    
+}
+header ul li a{
+text-decoration: none;
+transition-duration: .5s;
+font-weight: bold;
+color: #C08552;
+margin-right:20px ;
+padding: 5px;
+
+}
+header ul li a i{
+    color: #3C2C14;
+    margin-left: 4px;
+}
+
+header ul li a:hover{
+   background-color: #28180C;
+    padding: 5px;
+    border-radius: 10px;
+}
+.father{
+    width: 80%;
+    margin: auto;
+}
+nav{
+     justify-content: space-between;
+     display: flex;
+     border-radius: 15px;
+    border: 1px solid #3C2C14 ;
+    margin-bottom: 20px;
+}
+ 
+ .logo {
+  width: 80px;
+  height: 60px;;
+ }
+ .logo img{
+    width: 100%;
+    height: 100%;
+    transition-duration: 1s;
+}
+.logo img:hover{
+transform: scale(1.1) translateY(-5px);
+}
+/*****************************************************/
+/* home*/
+.container{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+.head{
+    width: 300px;
+    height: 300px;
+
+}
+.head .card{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: 0.6s;
+    transform-style: preserve-3d;
+    border-radius: 50%;
+}
+.head .card:hover{
+    transform: rotateY(180deg);
+}
+.in ,
+.out{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    border-radius: 50%;
+}
+.out{
+    transform: rotateY(180deg);
+}
+.container .nada {
+    text-align: center;
+    
+}
+.nada button{
+    background-color: #3C2C14;
+    border: 1px solid #3C2C14;
+    padding: 8px;
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
+    transition-duration: 0.5s;
+}
+.nada button:hover{
+    transform: scale(1.1) translateY(-2px);
+    font-weight: bold;
+}
+
+.container .nada h1,
+.container .nada h5{
+    margin-bottom: 20px;
+}
+.container .nada h5{
+    font-family: "Bitter", serif;
+}
+.container .nada h1{
+    
+    text-shadow: 60px;
+    font-family: "Shadows Into Light", cursive;
+    font-size: 70px;
+    text-shadow: 0 0 8px rgba(180,180,180 , 0.7);
+}
+    
+
+
+/*******************************************************/
+/* mu courses*/
+header .hug{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    padding: 40px;
+    
+}
+.hug .a a{
+    text-decoration: none;
+    color: #C08552;
+    font-family: "Shadows Into Light", cursive;
+    font-size: 35px;
+    transition-duration: 0.5s;
+
+}
+
+.hug .a a:hover{
+    transform: scale(1.1) translateY(-5px);
+    color:#9B0F06;
+}
+.hug .a h2{
+    font-size: 45px;
+    font-family: "Fraunces", serif;
+}
+.hug .a{
+    background-color: #EDDCC6;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgpa(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+    box-shadow: black;
+}
+.hug .a:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.hug .a img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+/****************************************************************/
+/*table*/
+.htable{
+    width: 70%;
+    margin:50px auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    
+}
+ .this h2{
+    font-family: "Shadows Into Light", cursive;
+    text-align: center;
+    font-size: 55px;
+}
+.htable table{
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: none;
+}
+
+th,td{
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #28180C;
+}
+table .o{
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+th{
+    background-color: #A98B76;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+    transition: 1s;
+}
+th:hover{
+    background-color: #C08552;
+}
+tr:nth-child(even){
+    background-color: #F5E9D8;
+    transition-duration: 1s;
+}
+tr:nth-child(even):hover{
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 1.2);
+}
+
+/********************************************************************/
+/* add my courses*/
+header .addcours{
+    font-size: 50px;
+    text-align: center;
+    font-family: "Shadows Into Light", cursive;
+
+}
+
+header .add1{
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 50px;
+    background-color: #DEAA79;
+    margin-bottom: 20px;
+
+}
+
+header .add1 input{
+    background-color: #3E2C23;
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    height: 50px;
+    border: none;
+    outline: none;
+    margin-bottom: 10px;
+    background-color: #F5E9D8;
+    transition-duration: 1s;
+
+}
+.add1 input:hover{
+    transform: scale(1.1) translateY(-2px);
+
+
+}
+.add1 .add3{
+    width: 100%;
+}
+.add1 .add3 textarea{
+padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    height: 100px;
+    border: none;
+    outline: none;
+    display: block;
+    margin-bottom: 30px;
+    background-color: #F5E9D8;
+    transition-duration: 1s;
+    resize: none;
+}
+.add1 .add3 textarea:hover{
+    transform: scale(1.1) translateY(-1px);
+}
+.add1 .add4 {
+    width: 450px;
+    height: 400px;
+
+} 
+.add1 .add4 img{
+    width: 100%;
+    height: 100%;
+}
+.add1 .add3 button{
+    width: 100%;
+    max-width: 350px;
+    height: 50px;
+    display: block;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #3E2C23;
+    transition-duration: 1s;
+    border: none;
+    outline: none;
+    color: whitesmoke;
+}
+.add1 .add3 button:hover{
+    transform: scale(1.1) translate(-2px);
+    background-color: #3E2C23;
+}
+.add1 .submit{
+    display: flex;
+    justify-content: center;
+    
+}
+.add1 .add3 label{
+  font-family: "Fraunces", serif;
+  margin-bottom: 10px;
+}
+
+
+/**********************************************************/
+/* contact us*/
+header .include{
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 50px;
+    background-color: #DEAA79;
+    margin-bottom: 20px;
+} 
+ .call{
+    text-align: center;
+    font-family: "Shadows Into Light", cursive;
+}
+ .call h2{
+    font-size: 70px;
+    letter-spacing: 2px;
+}
+ .include .contact{
+    width: 450px;
+    height: 300px;
+ }
+ .include .contact img{
+    width: 100%;
+    height: 100%;
+ }
+ .include .log {
+    width: 100%;
+}
+.include .log input{
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    height: 50px;
+    border: none;
+    outline: none;
+    margin-bottom: 10px;
+    background-color: #F5E9D8;
+    transition-duration: 1s;
+
+}
+.include .log input:hover{
+    transform: scale(1.1) translateY(-2px);
+
+}
+
+.include .log textarea{
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    height: 100px;
+    border: none;
+    outline: none;
+    display: block;
+    margin-bottom: 40px;
+    background-color: #F5E9D8;
+    transition-duration: 1s;
+    resize: none;
+    
+}
+.include .log textarea:hover{
+    transform: scale(1.1) translateY(-1px);
+}
+.include .log button{
+    width: 100%;
+    max-width: 350px;
+    height: 50px;
+    display: block;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #3E2C23;
+    transition-duration: 1s;
+    border: none;
+    outline: none;
+    color: whitesmoke;
+}
+.include .log button:hover{
+    transform: scale(1.1) translate(-2px);
+    background-color: #3E2C23;
+}
+.include .submit{
+    display: flex;
+    justify-content: center;
+    
+}
+.include label{
+  font-family: "Fraunces", serif;
+  margin-bottom: 10px;
+  align-items: center;
+}
+footer{
+    background-color: #3E2C23;
+    padding: 7px 0px;
+    margin-top: auto;
+}
+footer .our-media {
+    width: 45%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    border: 1px solid #3E2C23;
+    border-radius: 20px;
+    padding: 2px;
+    color: white;
+}
+footer .our-media .facebook,
+footer .our-media .whatsapp,
+footer .our-media .telegram{
+    font-size: 13px;
+    font-weight: bold;
+}
+footer .our-media a{
+    color: white;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+footer .our-media a:hover{
+    color: #DEAA79;
+    transform: scale(1.2);
+}
